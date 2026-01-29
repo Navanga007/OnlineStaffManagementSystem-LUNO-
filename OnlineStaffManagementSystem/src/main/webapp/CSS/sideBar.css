@@ -1,0 +1,89 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+/* Sidebar container */
+.sidebar {
+    width: 220px;
+    background-color: #003c3c;
+    padding-top: 20px;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    overflow-y: auto;
+}
+
+/* Logo */
+.sidebar .logo {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+/* General sidebar links */
+.sidebar a {
+    padding: 12px 20px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+/* Active/hovered links */
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #007c7c;
+}
+
+/* Dropdown parent */
+.dropdown .parent {
+    cursor: pointer;
+}
+
+/* Submenu container */
+.submenu {
+    display: none;
+    background-color: #004d4d;
+}
+
+/* Submenu links and buttons */
+.submenu a,
+.submenu button {
+    font-size: 14px;
+    padding: 10px 20px;
+    display: block;
+    color: white;
+    text-align: left;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+    font-family: inherit;
+}
+
+/* Hover state for submenu items */
+.submenu a:hover,
+.submenu button:hover {
+    background-color: #009999;
+}
+
+/* Remove outline from buttons */
+.submenu button:focus {
+    outline: none;
+}
+
+/* Main content styling (if needed) */
+.main {
+    margin-left: 220px;
+    flex: 1;
+    padding: 30px;
+    background-color: #f5f5f5;
+}

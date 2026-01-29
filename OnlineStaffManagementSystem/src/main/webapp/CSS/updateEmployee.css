@@ -1,0 +1,76 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin: 0;
+}
+
+.form-container {
+    background-color: white;
+    padding: 30px;
+    width: 700px;
+    margin: auto;
+    box-shadow: 0 0 10px gray;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Align labels on the left and inputs on the right */
+.form-row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    width: 200px;
+    margin-right: 10px;
+    text-align: right;
+}
+
+input,
+select {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    font-size: 14px;
+}
+
+input:read-only {
+    background-color: #e9e9e9;
+}
+
+input[type="submit"],
+button {
+    padding: 10px 20px;
+    background-color: #007c7c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    display: block;
+    width: 100%;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #005f5f;
+}
+
+#emailError {
+    color: red;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
